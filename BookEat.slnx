@@ -1,0 +1,26 @@
+<Solution>
+  <Folder Name="/API/">
+    <Project Path="BookEat.Api/BookEat.Api.csproj" />
+  </Folder>
+  <Folder Name="/Application/">
+    <Project Path="BookEat.Application/BookEat.Application.csproj" />
+  </Folder>
+  <Folder Name="/Core/">
+    <Project Path="BookEat.Domain/BookEat.Domain.csproj" />
+    <Project Path="BookEat.Model/BookEat.Model.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="BookEat.Infrastructure/BookEat.Infrastructure.csproj" />
+    <Project Path="BookEat.Persistence/BookEat.Persistence.csproj" />
+  </Folder>
+  <Folder Name="/IOC/">
+    <Project Path="BookEat.IOC/BookEat.IOC.csproj" />
+  </Folder>
+  <Folder Name="/Test/">
+    <Project Path="BookEat.Application.Test/BookEat.Application.Test.csproj" />
+    <Project Path="BookEat.Persistence.Test/BookEat.Persistence.Test.csproj" />
+  </Folder>
+  <Folder Name="/Web/">
+    <Project Path="BookEat.Web/BookEat.Web.csproj" />
+  </Folder>
+</Solution>
